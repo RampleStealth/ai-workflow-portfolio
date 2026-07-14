@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Workflow Portfolio
 
-## Getting Started
+A production-minded portfolio showcasing practical AI-powered web applications, workflow automation, and modern full-stack engineering.
 
-First, run the development server:
+## Live demo
+
+[Resume Tailor AI](https://ai-workflow-portfolio-dun.vercel.app/)
+
+> Replace the link above with your real Vercel URL.
+
+## Featured project: Resume Tailor AI
+
+Resume Tailor AI compares a resume with a target job description and generates practical, role-specific improvement suggestions.
+
+### Highlights
+
+- Responsive Next.js interface built with TypeScript and Tailwind CSS
+- Secure server-side API route for AI requests
+- Groq-powered AI suggestions
+- Input validation and character limits
+- Loading, empty, and error states
+- API key protected through environment variables
+- Deployed with Vercel and version-controlled with GitHub
+
+## Tech stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Groq API
+- Vercel
+- GitHub
+
+## Architecture
+
+The browser sends the resume and job description to a Next.js API route:
+
+```text
+Browser → Next.js API route → Groq API → Next.js API route → Browser
+```
+
+The Groq API key is used only on the server. It is stored locally in `.env.local` and in Vercel environment variables, never in client-side code or GitHub.
+
+## Run locally
+
+1. Clone the repository.
+
+```bash
+git clone https://github.com/RampleStealth/ai-workflow-portfolio.git
+```
+
+2. Install dependencies.
+
+```bash
+npm install
+```
+
+3. Create a `.env.local` file in the project root.
+
+```text
+GROQ_API_KEY=your_groq_api_key
+```
+
+4. Start the development server.
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+5. Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Roadmap
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- [x] Portfolio homepage
+- [x] Resume Tailor AI
+- [x] Groq AI integration
+- [x] GitHub and Vercel deployment
+- [ ] Email Organizer AI
+- [ ] Workflow Visualizer
+- [ ] Supabase authentication and saved history
+- [ ] Contact form
 
-## Learn More
+## Author
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Rameses Jay Wong  
+AI Workflow Engineer
