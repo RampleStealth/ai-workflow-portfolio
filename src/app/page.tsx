@@ -10,10 +10,10 @@ const featuredProjects = [
   {
     title: "Email Organizer AI",
     description:
-      "Classifies inbox messages, identifies action items, and proposes clear next steps.",
-    tags: ["Next.js", "Automation", "AI"],
-    status: "Planned build",
-    href: null,
+      "Classifies email content by category and priority, then provides a concise summary and next action.",
+    tags: ["Next.js", "Groq", "AI"],
+    status: "Live demo",
+    href: "/projects/email-organizer",
   },
   {
     title: "Workflow Visualizer",
@@ -37,22 +37,22 @@ export default function Home() {
           </a>
 
           <nav aria-label="Main navigation" className="flex items-center gap-5">
-  <a
-    href="#projects"
-    className="text-sm text-zinc-400 transition hover:text-white"
-  >
-    Projects
-  </a>
+            <a
+              href="#projects"
+              className="text-sm text-zinc-400 transition hover:text-white"
+            >
+              Projects
+            </a>
 
-  <a
-    href="https://github.com/RampleStealth"
-    target="_blank"
-    rel="noreferrer"
-    className="text-sm text-zinc-400 transition hover:text-white"
-  >
-    GitHub
-  </a>
-</nav>
+            <a
+              href="https://github.com/RampleStealth"
+              target="_blank"
+              rel="noreferrer"
+              className="text-sm text-zinc-400 transition hover:text-white"
+            >
+              GitHub
+            </a>
+          </nav>
         </header>
 
         <section className="flex flex-1 flex-col justify-center py-20">
@@ -137,15 +137,15 @@ export default function Home() {
                   ))}
                 </ul>
                 {project.href ? (
-  <a
-    href={project.href}
-    className="mt-6 inline-flex text-sm font-semibold text-white transition group-hover:text-cyan-300"
-  >
-    Open live demo →
-  </a>
-) : (
-  <p className="mt-6 text-sm text-zinc-500">In development</p>
-)}
+                  <a
+                    href={project.href}
+                    className="mt-6 inline-flex text-sm font-semibold text-white transition group-hover:text-cyan-300"
+                  >
+                    Open live demo →
+                  </a>
+                ) : (
+                  <p className="mt-6 text-sm text-zinc-500">In development</p>
+                )}
               </article>
             ))}
           </div>
