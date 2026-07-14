@@ -36,14 +36,23 @@ export default function Home() {
             Rameses Jay Wong
           </a>
 
-          <nav aria-label="Main navigation">
-            <a
-              href="#projects"
-              className="text-sm text-zinc-400 transition hover:text-white"
-            >
-              Projects
-            </a>
-          </nav>
+          <nav aria-label="Main navigation" className="flex items-center gap-5">
+  <a
+    href="#projects"
+    className="text-sm text-zinc-400 transition hover:text-white"
+  >
+    Projects
+  </a>
+
+  <a
+    href="https://github.com/RampleStealth"
+    target="_blank"
+    rel="noreferrer"
+    className="text-sm text-zinc-400 transition hover:text-white"
+  >
+    GitHub
+  </a>
+</nav>
         </header>
 
         <section className="flex flex-1 flex-col justify-center py-20">
